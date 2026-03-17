@@ -1,0 +1,15 @@
+body{
+font-family:Arial;
+}
+
+ul{
+list-style:none;
+padding:0;
+}
+
+li{
+background:#f2f2f2;
+margin:10px;
+padding:10px;
+border-radius:8px;
+}

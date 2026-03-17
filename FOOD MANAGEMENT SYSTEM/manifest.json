@@ -1,0 +1,15 @@
+{
+  "name": "Food Waste Reduction App",
+  "short_name": "FoodApp",
+  "start_url": "login.html",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#28a745",
+  "icons": [
+    {
+      "src": "icon.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    }
+  ]
+}
